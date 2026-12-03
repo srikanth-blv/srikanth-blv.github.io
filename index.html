@@ -1,570 +1,1127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Srikanth BLV | Product Manager & Platform Builder</title>
-<meta name="description" content="Product Manager & Senior Software Engineer with 4+ years building voice reliability, Matter/Thread smart home, and observability across Android TV at 8M+ scale.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #ffffff;
-  --surface: #f4f8ff;
-  --surface-alt: #eaf1ff;
-  --ink: #0f172a;        /* Deep slate black */
-  --navy: #0c2d6b;       /* Dark royal blue */
-  --blue: #2563eb;       /* Primary vibrant blue */
-  --light-blue: #dbeafe; /* Soft accent fill */
-  --mute: #475569;       /* Muted slate gray */
-  --line: #e2e8f0;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srikanth BLV — Product Engineer &amp; PM</title>
+  <meta name="description" content="Srikanth BLV — Product Engineer with 4 years of end-to-end ownership across Android TV / OTT platforms, Voice/Audio/Video, Observability, and IoT Matter/Thread integrations." />
 
-* { box-sizing: border-box; margin: 0; }
-html { scroll-behavior: smooth; }
+  <!-- Inter Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-body {
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
+  <style>
+    :root {
+      --bg-page: #F4F9FF;
+      --bg-light-blue: #E6F0FF;
+      --bg-surface: #FFFFFF;
+      --ink-black: #0B1120;      /* Primary black / deep slate text */
+      --ink-dark-blue: #0F294A;  /* Dark blue headings & emphasis */
+      --ink-blue: #1D4ED8;       /* Accent blue */
+      --ink-muted: #526071;      /* Muted gray/slate */
+      --border-light: rgba(29, 78, 216, 0.14);
+      --border-medium: rgba(15, 41, 74, 0.22);
+      --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-a { color: inherit; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-.wrap {
-  max-width: 880px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-/* Header */
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-}
-.logo {
-  font-weight: 700;
-  font-size: 18px;
-  letter-spacing: -0.02em;
-  color: var(--navy);
-  text-decoration: none;
-}
-header nav a {
-  margin-left: 24px;
-  text-decoration: none;
-  color: var(--mute);
-  font-size: 14px;
-  font-weight: 500;
-  transition: color 0.15s ease;
-}
-header nav a:hover { color: var(--blue); }
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-black);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-/* Center-Aligned Crisp Hero */
-.hero {
-  text-align: center;
-  padding: 64px 0 56px;
-  max-width: 680px;
-  margin: 0 auto;
-}
-.pfp-wrap {
-  width: 112px;
-  height: 112px;
-  margin: 0 auto 24px;
-  border-radius: 50%;
-  padding: 3px;
-  background: linear-gradient(135deg, var(--blue), var(--navy));
-  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
-}
-.pfp {
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
-  background: var(--surface-alt);
-}
-.status {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 14px;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--light-blue);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--navy);
-  margin-bottom: 20px;
-}
-.status::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--blue);
-  margin-right: 8px;
-}
-h1 {
-  font-weight: 700;
-  font-size: clamp(32px, 5vw, 44px);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-  margin-bottom: 16px;
-}
-h1 span { color: var(--blue); }
-.lead {
-  color: var(--mute);
-  font-size: 17px;
-  line-height: 1.6;
-  max-width: 560px;
-  margin: 0 auto 28px;
-}
-.btns {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-.btn {
-  padding: 11px 22px;
-  border-radius: 8px;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  color: var(--navy);
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 14px;
-  transition: all 0.15s ease;
-}
-.btn:hover {
-  border-color: var(--blue);
-  background: var(--surface);
-}
-.btn.p {
-  background: var(--navy);
-  border-color: var(--navy);
-  color: #ffffff;
-}
-.btn.p:hover {
-  background: var(--blue);
-  border-color: var(--blue);
-}
+    ::selection {
+      background: var(--bg-light-blue);
+      color: var(--ink-dark-blue);
+    }
 
-/* Sections & Typography Hierarchy */
-section { padding: 64px 0 0; }
-h2 {
-  font-weight: 700;
-  font-size: 28px;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  color: var(--navy);
-  margin-bottom: 8px;
-}
-.intro {
-  color: var(--mute);
-  font-size: 16px;
-  margin-bottom: 32px;
-}
+    /* Top Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+      z-index: 60;
+      pointer-events: none;
+    }
 
-/* Pillars */
-.pillar {
-  padding: 24px;
-  margin-bottom: 16px;
-  border-radius: 12px;
-  background: var(--surface);
-  border: 1px solid var(--light-blue);
-  display: grid;
-  grid-template-columns: 48px 1fr 2fr;
-  gap: 20px;
-  align-items: start;
-}
-.pillar-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 10px;
-  background: #ffffff;
-  border: 1px solid var(--light-blue);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 6px;
-}
-.pillar-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-.pillar h3 {
-  font-weight: 700;
-  font-size: 18px;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-}
-.pillar p {
-  color: var(--mute);
-  font-size: 15px;
-}
-.tags {
-  margin-top: 12px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.tags span {
-  font-size: 12px;
-  font-weight: 500;
-  padding: 3px 10px;
-  border-radius: 6px;
-  background: #ffffff;
-  border: 1px solid var(--light-blue);
-  color: var(--navy);
-}
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--ink-blue);
+      transition: width 0.1s linear;
+    }
 
-/* Case Studies (Finalized Inter Scale) */
-details {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 22px 24px;
-  margin-bottom: 14px;
-  background: var(--bg);
-  transition: border-color 0.15s ease, background 0.15s ease;
-}
-details[open] {
-  border-color: var(--blue);
-  background: var(--surface);
-}
-summary {
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  align-items: center;
-}
-summary::-webkit-details-marker { display: none; }
-summary::after {
-  content: "+";
-  font-size: 24px;
-  font-weight: 500;
-  color: var(--blue);
-  flex-shrink: 0;
-}
-details[open] summary::after { content: "\2212"; }
+    /* Sticky Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(244, 249, 255, 0.88);
+      border-bottom: 1px solid var(--border-light);
+    }
 
-.cs-title {
-  font-weight: 700;
-  font-size: 24px; /* Scales up smoothly, crisp hierarchy */
-  line-height: 1.25;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.cs-meta {
-  font-weight: 500;
-  font-size: 14px;
-  color: var(--mute);
-}
-.cs-meta strong {
-  color: var(--blue);
-  font-weight: 600;
-}
-details .body {
-  padding-top: 16px;
-  margin-top: 16px;
-  border-top: 1px solid var(--light-blue);
-  color: var(--ink);
-  font-size: 16px;
-  line-height: 1.6;
-  max-width: 65ch;
-}
-.metric-pill {
-  display: inline-block;
-  font-weight: 700;
-  font-size: 28px;
-  letter-spacing: -0.02em;
-  color: var(--blue);
-  margin-bottom: 6px;
-}
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
 
-/* Experience & Education Rows with Logo Placeholders */
-.org-card {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
-  padding: 20px 0;
-  border-top: 1px solid var(--line);
-}
-.org-card:first-of-type { border-top: none; }
-.org-logo {
-  width: 48px;
-  height: 48px;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 6px;
-  font-weight: 700;
-  font-size: 12px;
-  color: var(--navy);
-}
-.org-logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-.org-card h3 {
-  font-weight: 700;
-  font-size: 18px;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  margin-bottom: 4px;
-}
-.org-sub {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--blue);
-  margin-bottom: 6px;
-}
-.org-card p {
-  color: var(--mute);
-  font-size: 15px;
-}
+    .brand-link {
+      text-decoration: none;
+      color: var(--ink-dark-blue);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-/* Bottom CTA */
-.cta {
-  margin-top: 64px;
-  padding: 48px 32px;
-  border-radius: 16px;
-  background: var(--surface);
-  border: 1px solid var(--light-blue);
-  text-align: center;
-}
-.cta .intro { margin: 0 auto 24px; max-width: 460px; }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--ink-blue);
+      display: inline-block;
+    }
 
-footer {
-  margin-top: 64px;
-  border-top: 1px solid var(--line);
-  padding: 24px 0;
-  text-align: center;
-  color: var(--mute);
-  font-size: 14px;
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
 
-a:focus-visible, summary:focus-visible {
-  outline: 2px solid var(--blue);
-  outline-offset: 3px;
-}
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-black);
+      font-size: 0.875rem;
+      font-weight: 500;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
 
-@media (max-width: 680px) {
-  .pillar { grid-template-columns: 1fr; gap: 12px; }
-  header nav a:nth-child(3) { display: none; }
-  .cs-title { font-size: 20px; }
-}
-</style>
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1.5px;
+      background: var(--ink-blue);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.28s var(--ease-smooth);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-blue);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    /* Section Header */
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-blue);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0 0 12px 0;
+      color: var(--ink-dark-blue);
+    }
+
+    .section-lead {
+      color: var(--ink-muted);
+      max-width: 660px;
+      margin: 0 0 36px 0;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    /* Center-Aligned Crisp Hero */
+    .hero {
+      padding: 64px 0 60px;
+      border-bottom: 1px solid var(--border-light);
+      text-align: center;
+    }
+
+    .hero-center {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pfp-frame {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--ink-blue), var(--bg-light-blue));
+      border: 1px solid var(--border-medium);
+      margin-bottom: 20px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .pfp-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: var(--bg-light-blue);
+    }
+
+    .hero-meta {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-dark-blue);
+      background: var(--bg-light-blue);
+      border: 1px solid var(--border-light);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px 0;
+      color: var(--ink-black);
+    }
+
+    .hero-title span {
+      color: var(--ink-dark-blue);
+    }
+
+    .hero-summary {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--ink-muted);
+      max-width: 600px;
+      margin: 0 0 26px 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      background: var(--ink-dark-blue);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: transform 0.22s var(--ease-smooth), background-color 0.22s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--ink-blue);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      background: var(--bg-surface);
+      color: var(--ink-black);
+      border: 1px solid var(--border-medium);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.22s ease, transform 0.22s var(--ease-smooth), background-color 0.22s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--ink-blue);
+      background: var(--bg-light-blue);
+      color: var(--ink-dark-blue);
+      transform: translateY(-1px);
+    }
+
+    /* Impact Strip */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .metric-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.3s var(--ease-smooth), border-color 0.3s ease;
+    }
+
+    .metric-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--ink-blue);
+    }
+
+    .metric-value {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark-blue);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .metric-label {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-black);
+      line-height: 1.35;
+    }
+
+    .metric-sub {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    /* Placeholder Logo Slot (kept clean as placeholders) */
+    .logo-slot {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      border: 1px dashed var(--border-medium);
+      background: var(--bg-light-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .logo-slot img {
+      display: none;
+    }
+
+    .logo-placeholder-text {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-dark-blue);
+      text-align: center;
+      line-height: 1.15;
+      padding: 2px;
+      user-select: none;
+    }
+
+    /* Experience Layout */
+    .company-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .company-name {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark-blue);
+      margin: 0;
+    }
+
+    .company-role {
+      color: var(--ink-black);
+      font-size: 14px;
+      font-weight: 500;
+      margin-left: 8px;
+    }
+
+    .company-meta {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .initiatives-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .entry-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s var(--ease-smooth), border-color 0.3s ease;
+    }
+
+    .entry-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--ink-blue);
+    }
+
+    .entry-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    /* Case-study / initiative title: Inter Bold, 32px or section scale, -0.02em tracking */
+    .entry-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--ink-dark-blue);
+      margin: 0 0 6px 0;
+    }
+
+    .case-title-lg {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink-dark-blue);
+      margin: 0 0 8px 0;
+    }
+
+    .meta-line {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .body-copy {
+      margin: 0;
+      color: var(--ink-black);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .entry-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink-black);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .entry-list li {
+      margin-bottom: 8px;
+    }
+
+    .entry-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .tag {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-dark-blue);
+      background: var(--bg-light-blue);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-meta {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .edu-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: transform 0.3s var(--ease-smooth), border-color 0.3s ease;
+    }
+
+    .edu-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--ink-blue);
+    }
+
+    .edu-period {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .edu-degree {
+      color: var(--ink-black);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      margin: 6px 0 0 0;
+    }
+
+    .edu-cgpa {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-dark-blue);
+      background: var(--bg-light-blue);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .skill-group {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-smooth);
+    }
+
+    .skill-group:hover {
+      border-color: var(--ink-blue);
+      transform: translateY(-2px);
+    }
+
+    .skill-group-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark-blue);
+      margin: 0 0 12px 0;
+    }
+
+    .skill-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 36px 0 48px;
+      border-top: 1px solid var(--border-light);
+      background: var(--bg-light-blue);
+      color: var(--ink-black);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--ink-dark-blue);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-blue);
+      border-bottom-color: var(--ink-blue);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s var(--ease-smooth), transform 0.55s var(--ease-smooth);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .metric-card, .entry-card, .edu-card, .skill-group, .btn-primary, .btn-ghost { transition: none; }
+    }
+
+    @media (max-width: 960px) {
+      .impact-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+      .impact-grid,
+      .initiatives-grid,
+      .projects-grid,
+      .edu-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      section, .hero {
+        padding: 52px 0;
+      }
+      .case-title-lg {
+        font-size: 26px;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <a class="logo" href="#top">Srikanth BLV</a>
-    <nav>
-      <a href="#work">Case Studies</a>
-      <a href="#about">Experience</a>
-      <a href="https://www.linkedin.com/in/srikanthviswanath" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Srikanth BLV</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="top">
-    <!-- Crisp Center-Aligned Hero -->
-    <div class="hero">
-      <div class="pfp-wrap">
-        <img class="pfp" src="res/pfp.png" alt="Srikanth BLV" onerror="this.style.display='none'">
-      </div>
-      <div class="status">Open to Product Manager Roles · Bengaluru, India</div>
-      <h1>Building <span>0→1 platform products</span> at 8M+ user scale.</h1>
-      <p class="lead">4+ years owning voice, Matter/Thread smart home, and field observability end-to-end on Android TV. Transitioning engineering depth into customer-first product management.</p>
-      <div class="btns">
-        <a class="btn p" href="#work">Explore Case Studies</a>
-        <a class="btn" href="Srikanth_BLV_Resume.pdf" target="_blank">Download Resume</a>
-      </div>
-    </div>
+    <!-- Center-Aligned Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-center">
+          <div class="pfp-frame">
+            <img src="res/pfp.png" alt="Srikanth BLV profile picture" class="pfp-img" />
+          </div>
 
-    <!-- Core Product Pillars -->
-    <section id="what">
-      <h2>Core Focus Areas</h2>
-      <p class="intro">Where technical execution meets user impact.</p>
+          <div class="hero-meta reveal">
+            <span>Bengaluru, India</span>
+            <span>&middot;</span>
+            <span>Product Engineer &amp; PM</span>
+            <span>&middot;</span>
+            <span>4 Years Experience</span>
+          </div>
 
-      <div class="pillar">
-        <div class="pillar-icon">
-          <img src="res/ga.png" alt="Google Assistant" onerror="this.parentElement.textContent='GA'">
-        </div>
-        <div><h3>Voice & Assistant</h3></div>
-        <div>
-          <p>Owned the Google Assistant voice path from audio HAL to cloud backend, taking reliability from unstable to production-grade at scale.</p>
-          <div class="tags"><span>Android TV / AOSP</span><span>Voice UX</span><span>Java / Kotlin</span></div>
-        </div>
-      </div>
+          <h1 class="hero-title reveal">
+            Srikanth BLV &mdash; <span>0&rarr;1 Platform &amp; Smart-Home Products</span>
+          </h1>
 
-      <div class="pillar">
-        <div class="pillar-icon">
-          <img src="res/matter.png" alt="Matter Smart Home" onerror="this.parentElement.textContent='IoT'">
-        </div>
-        <div><h3>Smart Home (Matter)</h3></div>
-        <div>
-          <p>Defining a native Home Assistant experience on Android TV from 0→1, translating partner requirements into PRDs and architecture.</p>
-          <div class="tags"><span>Matter</span><span>Thread</span><span>PRD & Discovery</span></div>
-        </div>
-      </div>
+          <p class="hero-summary reveal">
+            4 years owning Android TV / OTT platform initiatives across voice, observability, AI workflows, and Matter/Thread smart home.
+          </p>
 
-      <div class="pillar">
-        <div class="pillar-icon">
-          <img src="res/obs.png" alt="Observability" onerror="this.parentElement.textContent='KPI'">
-        </div>
-        <div><h3>Fleet Observability</h3></div>
-        <div>
-          <p>Built field telemetry from zero alongside real-time executive dashboards to turn raw crash logs into prioritized product roadmaps.</p>
-          <div class="tags"><span>Firebase</span><span>Grafana</span><span>Product Analytics</span></div>
+          <div class="hero-actions reveal">
+            <a href="#experience" class="btn-primary">View Experience</a>
+            <a href="mailto:blv.srikanth@gmail.com" class="btn-ghost">blv.srikanth@gmail.com</a>
+            <a href="https://linkedin.com/in/srikanthviswanath" target="_blank" rel="noopener noreferrer" class="btn-ghost">linkedin.com/in/srikanthviswanath</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Case Studies -->
-    <section id="work">
-      <h2>Case Studies</h2>
-      <p class="intro">Click any initiative to view context, execution, and measurable outcomes.</p>
-
-      <details>
-        <summary>
-          <div>
-            <div class="cs-title">Stabilizing Google Assistant Voice Across 8M+ Devices</div>
-            <div class="cs-meta">Role: End-to-End Feature Owner &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Impact: Production-Grade Reliability at 8M+ Scale</strong></div>
+    <!-- Key Metrics -->
+    <section aria-label="Key outcomes">
+      <div class="container">
+        <div class="impact-grid">
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="count-up" data-target="90">90</span>%</div>
+            <div class="metric-label">Speech-to-Text Accuracy</div>
+            <div class="metric-sub">Voice pipeline redesign</div>
           </div>
-        </summary>
-        <div class="body">
-          Voice interactions suffered from inconsistent latency and dropped queries across living-room devices. As end-to-end owner spanning the audio HAL and Google backend integration, I diagnosed failure bottlenecks, prioritized high-frequency user intents, and shipped a resilient voice pipeline.<br><br>
-          <em>Add here: specific drop-off metrics, how you prioritized fixes, and the before/after success rate.</em>
-        </div>
-      </details>
 
-      <details>
-        <summary>
-          <div>
-            <div class="cs-title">0→1 Matter & Thread Smart Home Experience on Android TV</div>
-            <div class="cs-meta">Role: Product & Technical Lead &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Status: In Flight</strong></div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="count-up" data-target="83">83</span>%</div>
+            <div class="metric-label">Crashlytics Reduction</div>
+            <div class="metric-sub">Cross-functional triage</div>
           </div>
-        </summary>
-        <div class="body">
-          Defined a native Home Assistant experience on Android TV from the ground up. Synthesized hardware partner constraints and user workflows into clear PRDs, balancing latency, device onboarding simplicity, and Matter/Thread protocol compliance.<br><br>
-          <em>Add here: target user persona, key scope trade-offs, and launch milestones.</em>
-        </div>
-      </details>
 
-      <details>
-        <summary>
-          <div>
-            <div class="cs-title">Reducing Field Crashes by 83% Through 0→1 Observability</div>
-            <div class="cs-meta">Role: Platform & Analytics Owner &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Impact: -83% Crashlytics Issues</strong></div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="count-up" data-target="70">70</span>%</div>
+            <div class="metric-label">Less Manual Log Effort</div>
+            <div class="metric-sub">LLM log &amp; RCA pipeline</div>
           </div>
-        </summary>
-        <div class="body">
-          <div class="metric-pill">-83% Crash Rate</div><br>
-          Engineering teams lacked visibility into real-world set-top box failures until support tickets spiked. Built a 0→1 field observability pipeline and executive Grafana dashboards, enabling data-backed sprint prioritization that cut Firebase Crashlytics issues by 83%.<br><br>
-          <em>Add here: how leadership used your dashboards and downstream support cost savings.</em>
-        </div>
-      </details>
 
-      <details>
-        <summary>
-          <div>
-            <div class="cs-title">Natural-Language Smart Seeking in Media Playback</div>
-            <div class="cs-meta">Role: Creator & Prototyper &nbsp;|&nbsp; Timeline: 2023 &nbsp;|&nbsp; <strong>Deliverable: Working NLU Prototype</strong></div>
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="count-up" data-target="60">60</span>%</div>
+            <div class="metric-label">Certification Effort Saved</div>
+            <div class="metric-sub">Automated Matter test suite</div>
           </div>
-        </summary>
-        <div class="body">
-          Traditional fast-forward scrubbing creates friction when viewers want to revisit specific moments. Built a working Java and ExoPlayer prototype using NLU that lets users jump directly to scenes by actor, dialogue, or genre.<br><br>
-          <em>Add here: user validation insights and next steps for productionization.</em>
+
+          <div class="metric-card reveal">
+            <div class="metric-value"><span class="count-up" data-target="40">40</span>%</div>
+            <div class="metric-label">Fewer Support Calls</div>
+            <div class="metric-sub">+30% offline voice adoption</div>
+          </div>
         </div>
-      </details>
+      </div>
     </section>
 
     <!-- Experience -->
-    <section id="about">
-      <h2>Experience</h2>
-      <div class="org-card">
-        <div class="org-logo">
-          <img src="res/dish.png" alt="DISH Network" onerror="this.parentElement.textContent='DISH'">
+    <section id="experience">
+      <div class="container">
+        <span class="section-eyebrow reveal">Experience</span>
+        <h2 class="section-title reveal">End-to-end ownership across platform, voice, AI &amp; IoT.</h2>
+        <p class="section-lead reveal">
+          Driving roadmaps, technical architecture, observability, and cross-functional execution across Android TV and connected ecosystems.
+        </p>
+
+        <div class="company-banner reveal">
+          <div>
+            <h3 class="company-name" style="display:inline;">DISH Network</h3>
+            <span class="company-role">Product Engineer</span>
+          </div>
+          <div class="company-meta">June 2022 &ndash; Present &middot; Bengaluru, India</div>
         </div>
-        <div>
-          <h3>Senior Software Engineer — DISH Network</h3>
-          <div class="org-sub">4+ Years · Android TV Platform</div>
-          <p>Owned platform features end-to-end across voice, smart home, and observability—driving roadmap prioritization, PRDs, HLD/LLD architecture, and cross-functional delivery across 8M+ active devices.</p>
+
+        <div class="initiatives-grid">
+          <!-- Automated AI-Based Log Analysis Pipeline -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/log-pipeline.png" title="Placeholder logo">
+                  <img src="res/log-pipeline.png" alt="Automated AI-Based Log Analysis Pipeline" />
+                  <span class="logo-placeholder-text">LOGO</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Automated AI-Based Log Analysis Pipeline</h4>
+                  <div class="meta-line">Role: Product &amp; Platform Owner &nbsp;|&nbsp; Impact: -70% Manual Effort</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Built an automated, LLM-based log analysis and RCA pipeline that reduced manual analysis effort by 70%.</li>
+                <li>Built the roadmap for the pipeline, wrote agile user stories and acceptance criteria, and drove sprint execution.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">LLM Log Analysis</span>
+              <span class="tag">Automated RCA</span>
+              <span class="tag">Roadmap</span>
+              <span class="tag">Agile</span>
+            </div>
+          </article>
+
+          <!-- Offline Voice Search -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/offline-voice.png" title="Placeholder logo">
+                  <img src="res/offline-voice.png" alt="Offline Voice Search" />
+                  <span class="logo-placeholder-text">VOICE</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Offline Voice Search (On-Device Speech Recognition)</h4>
+                  <div class="meta-line">Role: 0&rarr;1 Prototyper &nbsp;|&nbsp; Impact: +30% Voice Adoption</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Prototyped an AI-based offline speech recognition engine using Whisper, enabling voice search without internet, increasing user voice adoption by 30%.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Whisper</span>
+              <span class="tag">On-Device Speech</span>
+              <span class="tag">Voice Search</span>
+            </div>
+          </article>
+
+          <!-- Google Assistant Voice Search -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/ga.png" title="Placeholder logo">
+                  <img src="res/ga.png" alt="Google Assistant" />
+                  <span class="logo-placeholder-text">GA</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Google Assistant Voice Search on Android TV</h4>
+                  <div class="meta-line">Role: End-to-End Owner &nbsp;|&nbsp; Impact: +90% STT Accuracy, -40% Support Calls</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Owned end-to-end across Audio HAL, remote microphone, and Google backend, taking voice from unstable to production-grade.</li>
+                <li>Customised search results based on user context to deliver more relevant voice search outcomes.</li>
+                <li>Redesigned the voice pipeline, increasing speech-to-text accuracy by 90%.</li>
+                <li>Partnered with support and sales to understand customer pain points and fix bugs, cutting support calls by 40%.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Google Assistant</span>
+              <span class="tag">Android TV</span>
+              <span class="tag">Audio HAL</span>
+              <span class="tag">Voice Path</span>
+            </div>
+          </article>
+
+          <!-- Matter / Thread IoT Smart Home -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/matter.png" title="Placeholder logo">
+                  <img src="res/matter.png" alt="Matter / Thread" />
+                  <span class="logo-placeholder-text">MATTER</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Matter / Thread IoT Smart Home on Android TV</h4>
+                  <div class="meta-line">Role: 0&rarr;1 Initiative Lead &nbsp;|&nbsp; Impact: -60% Certification Effort</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Drove a 0&rarr;1 Matter/Thread integration for a native Home Assistant experience, defining architecture, partners, and rollout.</li>
+                <li>Built the roadmap for delivering the Matter SDK and a pipeline for building it from open source.</li>
+                <li>Ran certification tests for legal approval and automated the test suite, reducing manual effort by 60%.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Matter / Thread</span>
+              <span class="tag">Matter SDK</span>
+              <span class="tag">IoT Smart Home</span>
+              <span class="tag">Test Automation</span>
+            </div>
+          </article>
+
+          <!-- Observability / Analytics -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/firebase.png" title="Placeholder logo">
+                  <img src="res/firebase.png" alt="Observability / Analytics" />
+                  <span class="logo-placeholder-text">KPI</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Observability / Analytics</h4>
+                  <div class="meta-line">Role: Observability Owner &nbsp;|&nbsp; Impact: -83% Crashlytics Issues</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Built Firebase Performance Monitoring, Crashlytics, and Analytics from 0&rarr;1 across Android TV, establishing field observability and defining health metrics with Product.</li>
+                <li>Built executive-facing observability into the voice path via Real-Time Reporting (RTR) and Grafana dashboards, turning failure signals into metrics stakeholders can act on.</li>
+                <li>Drove an 83% reduction in Firebase Crashlytics issues by coordinating triage across Engineering, QA, and Product.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Firebase</span>
+              <span class="tag">Crashlytics</span>
+              <span class="tag">RTR</span>
+              <span class="tag">Grafana</span>
+            </div>
+          </article>
+
+          <!-- Other Contributions -->
+          <article class="entry-card reveal">
+            <div>
+              <div class="entry-head">
+                <div class="logo-slot" data-res="res/contributions.png" title="Placeholder logo">
+                  <img src="res/contributions.png" alt="Other Contributions" />
+                  <span class="logo-placeholder-text">PM / TV</span>
+                </div>
+                <div>
+                  <h4 class="entry-title">Other Contributions</h4>
+                  <div class="meta-line">Role: Technical &amp; Product Bridge &nbsp;|&nbsp; Scope: Media3 &amp; Feature Specs</div>
+                </div>
+              </div>
+              <ul class="entry-list">
+                <li>Implemented Closed Captions during media playback using Media3/ExoPlayer on Android TV.</li>
+                <li>Acted as the technical bridge between Engineering and Product by writing feature specs and presenting platform health summaries to drive roadmap decisions.</li>
+              </ul>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Media3 / ExoPlayer</span>
+              <span class="tag">Closed Captions</span>
+              <span class="tag">Feature Specs</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Education & Leadership -->
-    <section>
-      <h2>Education & Leadership</h2>
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <span class="section-eyebrow reveal">Projects</span>
+        <h2 class="section-title reveal">Selected builds &amp; research.</h2>
+        <p class="section-lead reveal">
+          Applied prototypes spanning natural-language media navigation and smart-grid optimization.
+        </p>
 
-      <div class="org-card">
-        <div class="org-logo">
-          <img src="res/uva.png" alt="University of Virginia" onerror="this.parentElement.textContent='UVA'">
-        </div>
-        <div>
-          <h3>Product Management Specialization — University of Virginia</h3>
-          <div class="org-sub">August 2026</div>
-          <p>Product discovery, prioritization frameworks, agile delivery, and product analytics.</p>
+        <div class="projects-grid">
+          <article class="entry-card reveal">
+            <div>
+              <h3 class="case-title-lg">Smart Seeking in Android Playback</h3>
+              <div class="meta-line">Role: Creator &amp; Prototyper &nbsp;|&nbsp; Timeline: October 2023 &nbsp;|&nbsp; Impact: NLU Scene &amp; Actor Search</div>
+              <p class="body-copy">
+                Prototyped voice-based seeking by actor, scene, dialogue, or genre, showing product thinking in natural-language UX.
+              </p>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Android</span>
+              <span class="tag">ExoPlayer</span>
+              <span class="tag">NLU</span>
+            </div>
+          </article>
+
+          <article class="entry-card reveal">
+            <div>
+              <h3 class="case-title-lg">Optimal Allocation of Loading in Smart Grid</h3>
+              <div class="meta-line">Role: Researcher &nbsp;|&nbsp; Timeline: April 2022 &nbsp;|&nbsp; Impact: Game-Theoretic Grid Placement</div>
+              <p class="body-copy">
+                Proposed a methodology for optimal placement of distributed generation in smart grids, balancing performance and cost.
+              </p>
+            </div>
+            <div class="entry-tags">
+              <span class="tag">Game Theory</span>
+              <span class="tag">MATLAB</span>
+              <span class="tag">Simulink</span>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="org-card">
-        <div class="org-logo">
-          <img src="res/vnit.png" alt="VNIT Nagpur" onerror="this.parentElement.textContent='VNIT'">
-        </div>
-        <div>
-          <h3>B.Tech in Electrical & Electronics Engineering — VNIT Nagpur</h3>
-          <div class="org-sub">2018 – 2022</div>
-          <p>Foundation in systems engineering, signal processing, and embedded architectures.</p>
-        </div>
-      </div>
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <span class="section-eyebrow reveal">Education</span>
+        <h2 class="section-title reveal">Academic background.</h2>
+        <p class="section-lead reveal">
+          Product management specialization and engineering foundations.
+        </p>
 
-      <div class="org-card">
-        <div class="org-logo">
-          <img src="res/samvad.png" alt="Samvad Club" onerror="this.parentElement.textContent='LEAD'">
-        </div>
-        <div>
-          <h3>Co-founder, Samvad Debate & Discussion Club · Student Mentor</h3>
-          <div class="org-sub">VNIT Nagpur · 2019 – 2022</div>
-          <p>Co-founded campus-wide structured debate forums and mentored 14 incoming freshmen through their academic and personal transition.</p>
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="logo-slot" data-res="res/uva.png" title="Placeholder logo">
+              <img src="res/uva.png" alt="University of Virginia" />
+              <span class="logo-placeholder-text">UVA</span>
+            </div>
+            <div>
+              <span class="edu-period">August 2026</span>
+              <h3 class="entry-title">University of Virginia</h3>
+              <p class="edu-degree">Product Management Specialization</p>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="logo-slot" data-res="res/vnit.png" title="Placeholder logo">
+              <img src="res/vnit.png" alt="VNIT Nagpur" />
+              <span class="logo-placeholder-text">VNIT</span>
+            </div>
+            <div>
+              <span class="edu-period">July 2018 &ndash; May 2022 &middot; Nagpur, Maharashtra</span>
+              <h3 class="entry-title">NIT Nagpur (Visvesvaraya National Institute of Technology)</h3>
+              <p class="edu-degree">Bachelor of Technology (B.Tech.) in Electrical and Electronics Engineering</p>
+              <span class="edu-cgpa">CGPA: 8.52/10</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Contact CTA -->
-    <section id="contact" class="cta">
-      <h2>Let’s build products worth shipping.</h2>
-      <p class="intro">Open to Product Manager and Platform Product roles.</p>
-      <div class="btns">
-        <a class="btn p" href="mailto:blv.srikanth@gmail.com">Email Me</a>
-        <a class="btn" href="https://www.linkedin.com/in/srikanthviswanath" target="_blank" rel="noopener">Connect on LinkedIn</a>
-      </div>
-    </section>
-  </main>
+    <!-- Skills & Technologies -->
+    <section id="skills">
+      <div class="container">
+        <span class="section-eyebrow reveal">Skills and Technologies</span>
+        <h2 class="section-title reveal">Product strategy, platform depth &amp; tooling.</h2>
+        <p class="section-lead reveal">
+          Core competencies across product execution, observability, AI workflows, Android TV/AOSP, and software engineering.
+        </p>
 
-  <footer>© 2026 Srikanth BLV</footer>
-</div>
-</body>
-</html>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Product &amp; Strategy</h3>
+            <div class="skill-items">
+              <span class="tag">0&rarr;1 Initiatives</span>
+              <span class="tag">Roadmap Prioritization</span>
+              <span class="tag">User Stories</span>
+              <span class="tag">Acceptance Criteria</span>
+              <span class="tag">Sprint Planning</span>
+              <span class="tag">PRD</span>
+              <span class="tag">HLD/LLD</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">PM Tools &amp; Analytics</h3>
+            <div class="skill-items">
+              <span class="tag">Jira</span>
+              <span class="tag">Agile</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Google Analytics</span>
+              <span class="tag">Funnel Analytics</span>
+              <span class="tag">Market Research</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Observability &amp; Dashboards</h3>
+            <div class="skill-items">
+              <span class="tag">Firebase (Performance Monitoring, Crashlytics, Analytics)</span>
+              <span class="tag">RTR (Real-Time Reporting)</span>
+              <span class="tag">Grafana</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">AI &amp; Automation</h3>
+            <div class="skill-items">
+              <span class="tag">LLM Integration</span>
+              <span class="tag">RAG Pipelines</span>
+              <span class="tag">MCP</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">LLM Log Analysis</span>
+              <span class="tag">Automated RCA</span>
+              <span class="tag">Whisper</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Android &amp; Platform</h3>
+            <div class="skill-items">
+              <span class="tag">Android TV</span>
+              <span class="tag">STB</span>
+              <span class="tag">OTT</span>
+              <span class="tag">AOSP</span>
+              <span class="tag">Audio HAL</span>
+              <span class="tag">Media3/ExoPlayer</span>
+              <span class="tag">Voice Path</span>
