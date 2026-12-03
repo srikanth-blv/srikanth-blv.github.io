@@ -3,128 +3,568 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Srikanth BLV | Product-Minded Senior Software Engineer</title>
-<meta name="description" content="Case studies in voice reliability, Matter/Thread smart home, and observability across Android TV at 8M+ scale.">
+<title>Srikanth BLV | Product Manager & Platform Builder</title>
+<meta name="description" content="Product Manager & Senior Software Engineer with 4+ years building voice reliability, Matter/Thread smart home, and observability across Android TV at 8M+ scale.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f6f3;--ink:#16202e;--mute:#5b6675;--line:#dcdad3;--acc:#1f5eff;--card:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#0e131b;--ink:#e9edf3;--mute:#98a3b3;--line:#232c39;--acc:#6c9bff;--card:#141b26}}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif}
-a{color:inherit}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px}
-header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-header nav a{margin-left:22px;text-decoration:none;color:var(--mute);font-size:15px}
-header nav a:hover,.logo{color:var(--ink)}
-.logo{font:700 18px 'Bricolage Grotesque',sans-serif;text-decoration:none}
-h1,h2,h3{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.1;letter-spacing:-.02em}
-h1{font-size:clamp(38px,7vw,64px);margin:72px 0 24px;max-width:15em}
-h2{font-size:clamp(26px,4vw,36px);margin-bottom:12px}
-h3{font-size:22px;margin-bottom:8px}
-.lead{color:var(--mute);max-width:36em;font-size:19px}
-.status{margin-top:28px;font-size:15px;color:var(--mute)}
-.status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fb36d;margin-right:8px}
-.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:11px 20px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:500;font-size:15px}
-.btn.p{background:var(--ink);color:var(--bg)}
-section{padding:80px 0 0}
-.intro{color:var(--mute);margin-bottom:36px;max-width:38em}
-.pillar{padding:28px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:24px}
-.pillar p{color:var(--mute)}
-.tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-size:13px;padding:3px 11px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
-details{border-top:1px solid var(--line);padding:22px 0}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:26px;color:var(--acc)}
-details[open] summary::after{content:"\2212"}
-summary small{display:block;color:var(--mute);font-size:14px}
-details .body{padding-top:14px;color:var(--mute);max-width:40em}
-.metric{font:700 40px 'Bricolage Grotesque',sans-serif;color:var(--acc)}
-.job{border-left:2px solid var(--acc);padding-left:20px}
-.job p,.row p{color:var(--mute)}
-.row{padding:18px 0;border-top:1px solid var(--line)}
-.cta{text-align:left;padding-bottom:80px}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:14px}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-@media(max-width:640px){.pillar{grid-template-columns:1fr}header nav a:nth-child(n+4){display:none}}
+:root {
+  --bg: #ffffff;
+  --surface: #f4f8ff;
+  --surface-alt: #eaf1ff;
+  --ink: #0f172a;        /* Deep slate black */
+  --navy: #0c2d6b;       /* Dark royal blue */
+  --blue: #2563eb;       /* Primary vibrant blue */
+  --light-blue: #dbeafe; /* Soft accent fill */
+  --mute: #475569;       /* Muted slate gray */
+  --line: #e2e8f0;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  text-decoration: none;
+}
+header nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: var(--mute);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+header nav a:hover { color: var(--blue); }
+
+/* Center-Aligned Crisp Hero */
+.hero {
+  text-align: center;
+  padding: 64px 0 56px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.pfp-wrap {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, var(--blue), var(--navy));
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+}
+.pfp {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  background: var(--surface-alt);
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--light-blue);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+.status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+  margin-right: 8px;
+}
+h1 {
+  font-weight: 700;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+h1 span { color: var(--blue); }
+.lead {
+  color: var(--mute);
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 560px;
+  margin: 0 auto 28px;
+}
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 11px 22px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.15s ease;
+}
+.btn:hover {
+  border-color: var(--blue);
+  background: var(--surface);
+}
+.btn.p {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+.btn.p:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+/* Sections & Typography Hierarchy */
+section { padding: 64px 0 0; }
+h2 {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+.intro {
+  color: var(--mute);
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+/* Pillars */
+.pillar {
+  padding: 24px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--light-blue);
+  display: grid;
+  grid-template-columns: 48px 1fr 2fr;
+  gap: 20px;
+  align-items: start;
+}
+.pillar-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid var(--light-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 6px;
+}
+.pillar-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.pillar h3 {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.pillar p {
+  color: var(--mute);
+  font-size: 15px;
+}
+.tags {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tags span {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid var(--light-blue);
+  color: var(--navy);
+}
+
+/* Case Studies (Finalized Inter Scale) */
+details {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-bottom: 14px;
+  background: var(--bg);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+details[open] {
+  border-color: var(--blue);
+  background: var(--surface);
+}
+summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+";
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--blue);
+  flex-shrink: 0;
+}
+details[open] summary::after { content: "\2212"; }
+
+.cs-title {
+  font-weight: 700;
+  font-size: 24px; /* Scales up smoothly, crisp hierarchy */
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.cs-meta {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--mute);
+}
+.cs-meta strong {
+  color: var(--blue);
+  font-weight: 600;
+}
+details .body {
+  padding-top: 16px;
+  margin-top: 16px;
+  border-top: 1px solid var(--light-blue);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 65ch;
+}
+.metric-pill {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+  color: var(--blue);
+  margin-bottom: 6px;
+}
+
+/* Experience & Education Rows with Logo Placeholders */
+.org-card {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.org-card:first-of-type { border-top: none; }
+.org-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 6px;
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--navy);
+}
+.org-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.org-card h3 {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.org-sub {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--blue);
+  margin-bottom: 6px;
+}
+.org-card p {
+  color: var(--mute);
+  font-size: 15px;
+}
+
+/* Bottom CTA */
+.cta {
+  margin-top: 64px;
+  padding: 48px 32px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--light-blue);
+  text-align: center;
+}
+.cta .intro { margin: 0 auto 24px; max-width: 460px; }
+
+footer {
+  margin-top: 64px;
+  border-top: 1px solid var(--line);
+  padding: 24px 0;
+  text-align: center;
+  color: var(--mute);
+  font-size: 14px;
+}
+
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .pillar { grid-template-columns: 1fr; gap: 12px; }
+  header nav a:nth-child(3) { display: none; }
+  .cs-title { font-size: 20px; }
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-  <a class="logo" href="#top">Srikanth BLV</a>
-  <nav><a href="#work">Work</a><a href="#about">Experience</a><a href="https://www.linkedin.com/in/srikanthviswanath">LinkedIn</a><a href="#contact">Contact</a></nav>
-</header>
+  <header>
+    <a class="logo" href="#top">Srikanth BLV</a>
+    <nav>
+      <a href="#work">Case Studies</a>
+      <a href="#about">Experience</a>
+      <a href="https://www.linkedin.com/in/srikanthviswanath" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<main id="top">
-  <h1>Srikanth builds platforms that hold up for 8M+ users.</h1>
-  <p class="lead">Four years of end-to-end ownership on Android TV: voice, smart home, and field observability, shipped as 0→1 features on a fleet serving 8M+ users. Now moving into product management.</p>
-  <p class="status">Open to PM roles · Bengaluru, India</p>
-  <div class="btns">
-    <a class="btn p" href="#work">See my work</a>
-    <a class="btn" href="Srikanth_BLV_Resume.pdf">Download resume</a>
-  </div>
-
-  <section id="what">
-    <h2>Three things I keep coming back to</h2>
-    <p class="intro">Voice that works every time, a home that connects, and the data to know when something breaks.</p>
-    <div class="pillar"><div><h3>Voice & Assistant</h3></div><div><p>Owned the Google Assistant voice path from the audio HAL to Google's backend, taking it from unstable to production-grade at scale.</p><div class="tags"><span>Android TV / AOSP</span><span>Java</span><span>Kotlin</span></div></div></div>
-    <div class="pillar"><div><h3>Smart Home (Matter/Thread)</h3></div><div><p>Defining a native Home Assistant experience on Android TV from the ground up, working from partner requirements.</p><div class="tags"><span>Matter</span><span>Thread</span><span>PRD writing</span></div></div></div>
-    <div class="pillar"><div><h3>Observability</h3></div><div><p>Built field observability from scratch, plus real-time dashboards that executives use to see how the fleet is doing.</p><div class="tags"><span>Firebase</span><span>Grafana</span><span>Docker</span><span>Spring Boot</span></div></div></div>
-  </section>
-
-  <section id="work">
-    <h2>Case studies</h2>
-    <p class="intro">Open any case study for the detail.</p>
-    <details>
-      <summary><div><h3>Google Assistant & voice path ownership</h3><small>DISH Network · 8M+ users</small></div></summary>
-      <div class="body">Voice reliability overhaul, from an unstable state to production-grade scale. I was the end-to-end owner across the audio HAL and the Google backend. <br><br><em>Add here: the problem, what you changed, how you prioritized, and the result.</em></div>
-    </details>
-    <details>
-      <summary><div><h3>0→1 Matter / smart home integration</h3><small>DISH Network · In flight</small></div></summary>
-      <div class="body">A native Home Assistant experience on Android TV, defined from the ground up on Matter and Thread and shaped by partner requirements. <br><br><em>Add here: user problem, requirements you wrote, trade-offs, current status.</em></div>
-    </details>
-    <details>
-      <summary><div><h3>0→1 observability & operational efficiency</h3><small>DISH Network</small></div></summary>
-      <div class="body"><div class="metric">83%</div>reduction in Firebase Crashlytics issues. Field observability built from zero, with real-time dashboards for executives. <br><br><em>Add here: how you started, what you measured, what changed for the business.</em></div>
-    </details>
-    <details>
-      <summary><div><h3>Smart seeking in media playback</h3><small>Prototype · 2023</small></div></summary>
-      <div class="body">Voice-based seeking by actor, scene, dialogue, or genre, using NLU. A concept taken to a working prototype in Java and ExoPlayer. <br><br><em>Add here: why it matters for users and what you learned.</em></div>
-    </details>
-  </section>
-
-  <section id="about">
-    <h2>Experience</h2>
-    <div class="job">
-      <h3>Senior Software Engineer, DISH Network</h3>
-      <p>4+ years owning Android TV platform features end to end: roadmap prioritization, PRDs, HLD/LLD, and cross-functional leadership across voice, smart home, and observability.</p>
+  <main id="top">
+    <!-- Crisp Center-Aligned Hero -->
+    <div class="hero">
+      <div class="pfp-wrap">
+        <img class="pfp" src="res/pfp.png" alt="Srikanth BLV" onerror="this.style.display='none'">
+      </div>
+      <div class="status">Open to Product Manager Roles · Bengaluru, India</div>
+      <h1>Building <span>0→1 platform products</span> at 8M+ user scale.</h1>
+      <p class="lead">4+ years owning voice, Matter/Thread smart home, and field observability end-to-end on Android TV. Transitioning engineering depth into customer-first product management.</p>
+      <div class="btns">
+        <a class="btn p" href="#work">Explore Case Studies</a>
+        <a class="btn" href="Srikanth_BLV_Resume.pdf" target="_blank">Download Resume</a>
+      </div>
     </div>
-  </section>
 
-  <section>
-    <h2>Education & leadership</h2>
-    <div class="row"><h3>University of Virginia, Product Management Specialization</h3><p>August 2026. Discovery, prioritization frameworks, agile delivery, and product analytics.</p></div>
-    <div class="row"><h3>VNIT Nagpur, B.Tech in Electrical and Electronics Engineering</h3><p>July 2018 to May 2022.</p></div>
-    <div class="row"><h3>Co-founder, Samvad Debate & Discussion Club</h3><p>2019 to 2022. Ran structured discussions and events that built critical thinking and public speaking across campus.</p></div>
-    <div class="row"><h3>Student Mentor, VNIT</h3><p>2020 to 2022. Mentored 14 freshmen through their transition to college.</p></div>
-  </section>
+    <!-- Core Product Pillars -->
+    <section id="what">
+      <h2>Core Focus Areas</h2>
+      <p class="intro">Where technical execution meets user impact.</p>
 
-  <section id="contact" class="cta">
-    <h2>Let's build something worth shipping.</h2>
-    <p class="intro">Open to product management and platform-ownership conversations.</p>
-    <div class="btns">
-      <a class="btn p" href="mailto:blv.srikanth@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/srikanthviswanath">LinkedIn</a>
-    </div>
-  </section>
-</main>
-<footer>© 2026 Srikanth BLV</footer>
+      <div class="pillar">
+        <div class="pillar-icon">
+          <img src="res/ga.png" alt="Google Assistant" onerror="this.parentElement.textContent='GA'">
+        </div>
+        <div><h3>Voice & Assistant</h3></div>
+        <div>
+          <p>Owned the Google Assistant voice path from audio HAL to cloud backend, taking reliability from unstable to production-grade at scale.</p>
+          <div class="tags"><span>Android TV / AOSP</span><span>Voice UX</span><span>Java / Kotlin</span></div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">
+          <img src="res/matter.png" alt="Matter Smart Home" onerror="this.parentElement.textContent='IoT'">
+        </div>
+        <div><h3>Smart Home (Matter)</h3></div>
+        <div>
+          <p>Defining a native Home Assistant experience on Android TV from 0→1, translating partner requirements into PRDs and architecture.</p>
+          <div class="tags"><span>Matter</span><span>Thread</span><span>PRD & Discovery</span></div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-icon">
+          <img src="res/obs.png" alt="Observability" onerror="this.parentElement.textContent='KPI'">
+        </div>
+        <div><h3>Fleet Observability</h3></div>
+        <div>
+          <p>Built field telemetry from zero alongside real-time executive dashboards to turn raw crash logs into prioritized product roadmaps.</p>
+          <div class="tags"><span>Firebase</span><span>Grafana</span><span>Product Analytics</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="work">
+      <h2>Case Studies</h2>
+      <p class="intro">Click any initiative to view context, execution, and measurable outcomes.</p>
+
+      <details>
+        <summary>
+          <div>
+            <div class="cs-title">Stabilizing Google Assistant Voice Across 8M+ Devices</div>
+            <div class="cs-meta">Role: End-to-End Feature Owner &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Impact: Production-Grade Reliability at 8M+ Scale</strong></div>
+          </div>
+        </summary>
+        <div class="body">
+          Voice interactions suffered from inconsistent latency and dropped queries across living-room devices. As end-to-end owner spanning the audio HAL and Google backend integration, I diagnosed failure bottlenecks, prioritized high-frequency user intents, and shipped a resilient voice pipeline.<br><br>
+          <em>Add here: specific drop-off metrics, how you prioritized fixes, and the before/after success rate.</em>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <div>
+            <div class="cs-title">0→1 Matter & Thread Smart Home Experience on Android TV</div>
+            <div class="cs-meta">Role: Product & Technical Lead &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Status: In Flight</strong></div>
+          </div>
+        </summary>
+        <div class="body">
+          Defined a native Home Assistant experience on Android TV from the ground up. Synthesized hardware partner constraints and user workflows into clear PRDs, balancing latency, device onboarding simplicity, and Matter/Thread protocol compliance.<br><br>
+          <em>Add here: target user persona, key scope trade-offs, and launch milestones.</em>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <div>
+            <div class="cs-title">Reducing Field Crashes by 83% Through 0→1 Observability</div>
+            <div class="cs-meta">Role: Platform & Analytics Owner &nbsp;|&nbsp; Org: DISH Network &nbsp;|&nbsp; <strong>Impact: -83% Crashlytics Issues</strong></div>
+          </div>
+        </summary>
+        <div class="body">
+          <div class="metric-pill">-83% Crash Rate</div><br>
+          Engineering teams lacked visibility into real-world set-top box failures until support tickets spiked. Built a 0→1 field observability pipeline and executive Grafana dashboards, enabling data-backed sprint prioritization that cut Firebase Crashlytics issues by 83%.<br><br>
+          <em>Add here: how leadership used your dashboards and downstream support cost savings.</em>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <div>
+            <div class="cs-title">Natural-Language Smart Seeking in Media Playback</div>
+            <div class="cs-meta">Role: Creator & Prototyper &nbsp;|&nbsp; Timeline: 2023 &nbsp;|&nbsp; <strong>Deliverable: Working NLU Prototype</strong></div>
+          </div>
+        </summary>
+        <div class="body">
+          Traditional fast-forward scrubbing creates friction when viewers want to revisit specific moments. Built a working Java and ExoPlayer prototype using NLU that lets users jump directly to scenes by actor, dialogue, or genre.<br><br>
+          <em>Add here: user validation insights and next steps for productionization.</em>
+        </div>
+      </details>
+    </section>
+
+    <!-- Experience -->
+    <section id="about">
+      <h2>Experience</h2>
+      <div class="org-card">
+        <div class="org-logo">
+          <img src="res/dish.png" alt="DISH Network" onerror="this.parentElement.textContent='DISH'">
+        </div>
+        <div>
+          <h3>Senior Software Engineer — DISH Network</h3>
+          <div class="org-sub">4+ Years · Android TV Platform</div>
+          <p>Owned platform features end-to-end across voice, smart home, and observability—driving roadmap prioritization, PRDs, HLD/LLD architecture, and cross-functional delivery across 8M+ active devices.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Leadership -->
+    <section>
+      <h2>Education & Leadership</h2>
+
+      <div class="org-card">
+        <div class="org-logo">
+          <img src="res/uva.png" alt="University of Virginia" onerror="this.parentElement.textContent='UVA'">
+        </div>
+        <div>
+          <h3>Product Management Specialization — University of Virginia</h3>
+          <div class="org-sub">August 2026</div>
+          <p>Product discovery, prioritization frameworks, agile delivery, and product analytics.</p>
+        </div>
+      </div>
+
+      <div class="org-card">
+        <div class="org-logo">
+          <img src="res/vnit.png" alt="VNIT Nagpur" onerror="this.parentElement.textContent='VNIT'">
+        </div>
+        <div>
+          <h3>B.Tech in Electrical & Electronics Engineering — VNIT Nagpur</h3>
+          <div class="org-sub">2018 – 2022</div>
+          <p>Foundation in systems engineering, signal processing, and embedded architectures.</p>
+        </div>
+      </div>
+
+      <div class="org-card">
+        <div class="org-logo">
+          <img src="res/samvad.png" alt="Samvad Club" onerror="this.parentElement.textContent='LEAD'">
+        </div>
+        <div>
+          <h3>Co-founder, Samvad Debate & Discussion Club · Student Mentor</h3>
+          <div class="org-sub">VNIT Nagpur · 2019 – 2022</div>
+          <p>Co-founded campus-wide structured debate forums and mentored 14 incoming freshmen through their academic and personal transition.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="cta">
+      <h2>Let’s build products worth shipping.</h2>
+      <p class="intro">Open to Product Manager and Platform Product roles.</p>
+      <div class="btns">
+        <a class="btn p" href="mailto:blv.srikanth@gmail.com">Email Me</a>
+        <a class="btn" href="https://www.linkedin.com/in/srikanthviswanath" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Srikanth BLV</footer>
 </div>
 </body>
 </html>
